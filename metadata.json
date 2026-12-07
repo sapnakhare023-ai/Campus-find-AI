@@ -1,0 +1,6 @@
+{
+  "name": "CampusFind AI",
+  "description": "AI-powered campus lost and found platform using Gemini semantic matching to reunite students with misplaced belongings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
